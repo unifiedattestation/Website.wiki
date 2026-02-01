@@ -1,5 +1,7 @@
 # Setup & Running
 
+This page is kept short. For full installation steps, see [Installation-Guide](Installation-Guide).
+
 ## Backend + Portal
 ```
 cd Backend

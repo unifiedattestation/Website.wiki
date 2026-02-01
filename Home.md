@@ -17,6 +17,10 @@ Welcome to the Unified Attestation project wiki. This wiki documents the full ar
 - [Server SDKs](Server-SDKs)
 - [Database](Database)
 - [Setup & Running](Setup-and-Running)
+- [Installation Guide](Installation-Guide)
+- [Environment Variables](Environment-Variables)
+- [config.yaml](Config-Yaml)
+- [Root Cert Generation](Root-Cert-Generation)
 - [Security Notes](Security-Notes)
 - [Troubleshooting](Troubleshooting)
 
