@@ -25,6 +25,6 @@ Welcome to the Unified Attestation project wiki. This wiki documents the full ar
 - **No DeviceID, no RequestID** in the protocol.
 - **Provider discovery A2**: SDK returns backendIds only.
 - **requestHash** = SHA-256(UTF8(canonicalRequestString)).
-- **Token** is signed by backend (Option A); apps never see device PoP.
+- **Token** is signed by backend; apps never see device PoP.
 - **scopedDeviceId** = SHA-256(backendId || projectId || spkiDER) for logs only.
 - **Federation** verifies tokens offline using stored public keys.
