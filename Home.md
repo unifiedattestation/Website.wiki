@@ -3,22 +3,22 @@
 Welcome to the Unified Attestation project wiki. This wiki documents the full architecture, implementation details, workflows, and operational guidance for the system.
 
 ## Contents
-- [Architecture](Architecture.md)
-- [Protocol](Protocol.md)
-- [Backend](Backend.md)
-- [Frontend Portal](Frontend-Portal.md)
-- [OEM Trust Anchors & Keybox](OEM-Trust-Anchors-and-Keybox.md)
-- [Attestation Validation](Attestation-Validation.md)
-- [Federation](Federation.md)
-- [Android System Service](Android-System-Service.md)
-- [Android SDK](Android-SDK.md)
-- [Example App](Example-App.md)
-- [Example App Server](Example-App-Server.md)
-- [Server SDKs](Server-SDKs.md)
-- [Database](Database.md)
-- [Setup & Running](Setup-and-Running.md)
-- [Security Notes](Security-Notes.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Architecture](Architecture)
+- [Protocol](Protocol)
+- [Backend](Backend)
+- [Frontend Portal](Frontend-Portal)
+- [OEM Trust Anchors & Keybox](OEM-Trust-Anchors-and-Keybox)
+- [Attestation Validation](Attestation-Validation)
+- [Federation](Federation)
+- [Android System Service](Android-System-Service)
+- [Android SDK](Android-SDK)
+- [Example App](Example-App)
+- [Example App Server](Example-App-Server)
+- [Server SDKs](Server-SDKs)
+- [Database](Database)
+- [Setup & Running](Setup-and-Running)
+- [Security Notes](Security-Notes)
+- [Troubleshooting](Troubleshooting)
 
 ## Quick Facts
 - **Single Backend** acts as both Home Backend (X) and Device Backend (Y).
