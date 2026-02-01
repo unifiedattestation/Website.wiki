@@ -40,7 +40,7 @@ cd Android-Example-App
 ### 2) Run
 ```bash
 cd Backend
-docker-compose up --build
+docker-compose up
 ```
 
 ## Postgres / Prisma
