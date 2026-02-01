@@ -3,7 +3,6 @@
 All backend settings live in `Backend/config.yaml`. Example fields:
 
 - `backendId` — UUIDv7 backend identifier (auto-generated if missing).
-- `externalUrl` — public base URL for reverse-proxied deployments.
 - `jwtSecret` — portal JWT signing secret.
 - `ua_root_rsa_cert_path` — RSA root cert path.
 - `ua_root_rsa_private_key_path` — RSA root key path.

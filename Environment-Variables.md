@@ -5,7 +5,6 @@
 - `DATABASE_URL` — PostgreSQL connection string.
 - `PORT` — backend HTTP port (default 3001).
 - `UA_BACKEND_ID` — override backendId (normally from config).
-- `UA_EXTERNAL_URL` — override externalUrl (reverse proxy/public URL).
 - `UA_API_SECRET_HEADER` — override API secret header name.
 - `UA_ACTIVE_KID` — override active signing key ID.
 - `UA_JWT_SECRET` — override `jwtSecret` from config for portal JWTs.
