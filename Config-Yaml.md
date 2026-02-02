@@ -25,10 +25,8 @@ signingKeys:
 ## security
 ```
 security:
-  apiSecretHeader: x-ua-api-secret
   jwt:
     accessTtlMinutes: 15
     refreshTtlDays: 30
 ```
-- `apiSecretHeader` — header name for `/api/v1/app/decodeToken`.
 - `jwt.*` — portal JWT TTL settings.
