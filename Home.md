@@ -6,6 +6,7 @@ Welcome to the Unified Attestation project wiki. This wiki documents the full ar
 - [Architecture](Architecture)
 - [Protocol](Protocol)
 - [Backend](Backend)
+- [Public Device Registry](Public-Device-Registry)
 - [Frontend Portal](Frontend-Portal)
 - [OEM Trust Anchors & Keybox](OEM-Trust-Anchors-and-Keybox)
 - [Attestation Validation](Attestation-Validation)

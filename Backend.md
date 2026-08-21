@@ -9,6 +9,8 @@ The backend is a single service acting as both Home Backend (X) and Device Backe
 - `POST /api/v1/app/decodeToken` — token verification (app server)
 - `GET /api/v1/info/root` — root cert bundle
 - `GET /api/v1/info/status` — revoked serial list
+- `GET /api/v1/devices` — public, searchable/paginated device list (see [Public Device Registry](Public-Device-Registry))
+- `GET /api/v1/devices/:slug` — public device detail (certificate + builds)
 
 ## Key behaviors
 - **projectId enforcement**: must match attested packageName.
