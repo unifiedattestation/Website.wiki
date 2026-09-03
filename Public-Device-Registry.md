@@ -11,7 +11,7 @@
 ```
 GET /api/v1/devices?search=&page=&pageSize=
 ```
-- `search` — optional, free-text, matched case-insensitively against manufacturer, brand, model, codename, slug, and the OEM organization name.
+- `search` — optional, free-text, matched case-insensitively against model, codename, slug, and the OEM organization's name/manufacturer/brand.
 - `page` — default `1`.
 - `pageSize` — default `20`, max `100`.
 
