@@ -16,6 +16,8 @@ Welcome to the Unified Attestation project wiki. This wiki documents the full ar
 - [Example App](Example-App)
 - [Example App Server](Example-App-Server)
 - [Server SDKs](Server-SDKs)
+- [Client-Side Verification](Client-Side-Verification)
+- [API Reference](API-Reference)
 - [Database](Database)
 - [Setup & Running](Setup-and-Running)
 - [Installation Guide](Installation-Guide)
