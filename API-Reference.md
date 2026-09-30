@@ -145,7 +145,7 @@ The core attestation-verification endpoint — what the Android SDK/Service call
   "verdict": { "isTrusted": true, "reasonCodes": [] }
 }
 ```
-`expiresAt` = mint time + 60s (fixed TTL). Possible `reasonCodes` values: `BOOT_STATE_UNVERIFIED`, `ATTESTATION_NOT_HARDWARE`, `KEYMASTER_NOT_HARDWARE`, `OS_PATCHLEVEL_MISSING`, `BUILD_POLICY_MISMATCH`, `BUILD_PREFILTER_MISMATCH`. The signed token's decoded payload contains `iss, iat, exp, projectId, requestHash, app:{packageName,signerDigests}, deviceIntegrity, verdict`.
+`expiresAt` = mint time + 60s (fixed TTL). Possible `reasonCodes` values: `DEVICE_UNLOCKED`, `BOOT_STATE_UNVERIFIED`, `ATTESTATION_NOT_HARDWARE`, `KEYMASTER_NOT_HARDWARE`, `OS_PATCHLEVEL_MISSING`, `BUILD_POLICY_MISMATCH`, `BUILD_PREFILTER_MISMATCH`. The signed token's decoded payload contains `iss, iat, exp, projectId, requestHash, app:{packageName,signerDigests}, deviceIntegrity, verdict`.
 
 **Errors** (all `400` unless noted):
 | code | Trigger |
